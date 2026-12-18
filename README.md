@@ -123,6 +123,7 @@ Import the dataset into a MySQL table named `restaurant_data`, then run `zomato_
 
 ---
 
+
 ## Author
 
 **Sadda Seshu**
